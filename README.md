@@ -49,7 +49,7 @@ Always on. Skills link to them instead of repeating them.
 | --- | --- |
 | `lean-code` | Make the smallest complete change: skip what nobody asked for, reuse what exists, delete before adding. Lists what never to cut (validation, data safety, security, accessibility, tests). |
 | `no-broken-windows` | Every flaw found while working is fixed (in scope), filed as an issue (out of scope) or dismissed with a reason. Never left as a TODO or a note. Defines the four finding groups: Issue, Gap, Pattern drift, Lean. |
-| `git-workflow` | No force push, rebase, squash or amending pushed commits. Branch `feature/<issue>-<slug>`, PR-only merges. Commits are `#<issue> <issue title>` plus bullets, no `feat:`/`fix:` prefixes. |
+| `git-workflow` | No force push, rebase, squash or amending pushed commits. Branch `feature/<issue>-<slug>`, PR-only merges. Commits are `#<issue> <title>` with optional bullets, no `feat:`/`fix:` prefixes. |
 | `docs-upkeep` | When work proves an instruction wrong, verify it and fix it in the one file that owns it. |
 
 ## Skills

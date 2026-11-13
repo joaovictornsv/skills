@@ -31,12 +31,12 @@ Stage files by name (`git add <file>`, not `git add .`). One logical change per 
 Every commit is tied to an issue. If none exists, create one first (`create-issue`).
 
 ```text
-#42 Add password reset
+#42 Add the reset link to the login page
 
-- adds the reset link to the login page
+- optional bullets with details
 ```
 
-- **Subject:** `#<number> <issue title>`, the title exactly as on GitHub (`gh issue view <number> --json title -q .title`).
-- **Body:** `- ` bullets naming what this commit changes, not the whole issue.
+- **Subject:** `#<issue number> <title>`. The title says what this commit does; it does not have to match the issue title.
+- **Body (optional):** `- ` bullets with details the subject does not cover.
 - **No type prefixes** (`feat:`, `fix:`, `chore:`). The issue number is what matters.
 - Pass multi-line messages with a HEREDOC: `git commit -m "$(cat <<'EOF' ... EOF)"`.
