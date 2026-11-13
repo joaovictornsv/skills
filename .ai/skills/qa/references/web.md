@@ -1,6 +1,8 @@
 # Web
 
-Use the browser tool this environment has: a browser MCP (Playwright, Chrome, Firefox devtools), a built-in preview, or the `agent-browser` CLI. Prefer reading the page structure (accessibility snapshot) to find elements, and screenshots to judge how it looks.
+Use the browser tool this environment has: the T3 Code browser, a browser MCP (Playwright, Chrome, Firefox devtools), or the `agent-browser` CLI. Prefer reading the page structure (accessibility snapshot) to find elements, and screenshots to judge how it looks.
+
+In T3 Code, use its `preview_*` tools: `preview_open` / `preview_navigate` to load the page, `preview_snapshot` to read it, `preview_act` to click and type, `preview_wait_for` before asserting, `preview_resize` and `preview_set_appearance` for screen sizes and dark mode, and `preview_recording_start` / `preview_recording_stop` to record a flow as evidence. Close tabs you opened when done.
 
 With `agent-browser`:
 
