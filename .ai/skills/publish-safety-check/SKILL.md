@@ -41,7 +41,7 @@ and `git branch -a` first so the report can say exactly which commits and branch
 
 Triage every finding. BLOCK means a real leak until shown otherwise. WARN needs a look: public
 license author emails, documentation IPs and test fixtures are usually fine. Don't hide a
-finding because it looks like a game word or a palette token; read the line and decide.
+finding because it looks harmless at a glance; read the line and decide.
 
 ## 3. Check what the script can't
 

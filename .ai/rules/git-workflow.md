@@ -31,9 +31,9 @@ Stage files by name (`git add <file>`, not `git add .`). One logical change per 
 Every commit is tied to an issue. If none exists, create one first (`create-issue`).
 
 ```text
-#16 Draw the HUD
+#42 Add password reset
 
-- draws the hearts and the day counter
+- adds the reset link to the login page
 ```
 
 - **Subject:** `#<number> <issue title>`, the title exactly as on GitHub (`gh issue view <number> --json title -q .title`).
