@@ -27,12 +27,13 @@ Show the version and the notes. Wait for approval.
 
 ## 3. Publish
 
-1. Run the release steps in `.ai/project.md` (version bump, build, changelog file). A version bump is a commit that follows `.ai/rules/git-workflow.md` and goes through a PR when the base branch is protected.
-2. Tag and publish:
+1. Create the release issue with `create-issue`: title `Release v<version>`, the approved notes as its body. Release commits and PRs reference it.
+2. Run the release steps in `.ai/project.md` (version bump, build, changelog file). A version bump is a commit that follows `.ai/rules/git-workflow.md` and goes through a PR.
+3. Tag and publish:
 
 ```bash
 gh release create v<version> --target <base branch> --title "v<version>" --notes-file <notes file>
 ```
 
-3. Run the deploy step from `.ai/project.md` if there is one, then check the released version is live.
-4. Return the release URL.
+4. Run the deploy step from `.ai/project.md` if there is one, then check the released version is live.
+5. Close the release issue with the release URL: `gh issue close <N> --comment "<release URL>"`. Return the release URL.

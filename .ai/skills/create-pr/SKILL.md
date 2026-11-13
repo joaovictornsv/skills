@@ -40,7 +40,7 @@ Closes #N
 
 ```bash
 gh pr create --base <base branch> --assignee "$(gh api user --jq .login)" \
-  --title "#<N> <issue title>" --body "$(cat <<'EOF'
+  --title "#<N> <what the PR does>" --body "$(cat <<'EOF'
 …
 EOF
 )"
