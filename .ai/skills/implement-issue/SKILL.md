@@ -26,7 +26,7 @@ Append it, keeping the original text. Reuse an existing one; refine it only when
 - [ ] (TODO) (VERIFY) Checks from `.ai/project.md`.
 - [ ] (TODO) (QA) Browser test with `qa`. Proof: the last line of the report, or (SKIP) Reason: <why>.
 - [ ] (TODO) (PR) Open the PR.
-- [ ] (TODO) (REVIEW) Review gate. Proof: the review's last line.
+- [ ] (TODO) (REVIEW) Review gate. Proof: the review's last line, what was dismissed and the issues filed.
 ```
 
 States: `(TODO)`, `(IN PROGRESS)`, `[x] (DONE) … Proof: …`, `(BLOCKED) … Reason: …`, `[x] (SKIP) … Reason: …`.
@@ -58,11 +58,19 @@ Run the checks and report the real output. Then open the PR with `create-pr`, wi
 
 ## 6. Review gate
 
-The PR is not ready until an agent that did not write it has read it.
+The PR is not ready until an agent that did not write it has read it. The gate looks for what would hurt a user or mislead the next change. It does not make the PR perfect.
 
 1. Start a separate agent with fresh context. Give it only the PR number and tell it to follow `.ai/skills/review-pr/SKILL.md` and change no code. If you cannot start one, say so and stop; never review your own work instead.
-2. Sort each finding by `no-broken-windows.md`: fix, file or dismiss. List filed issues and dismissals in the PR body under `## Found along the way`.
-3. Push fixes as new commits. `Ready to merge: no` means a new round with a new agent. A `yes` followed only by Lean fixes needs no new round.
-4. At `yes`, mark `(REVIEW)` done with that line. After three rounds without it, mark it `(BLOCKED)` and say what is still open.
+2. Weigh each finding by what it costs if it stays. The reviewer's last line does not decide this: a `no` whose findings are all small is a pass.
+
+   | The finding | Do |
+   | --- | --- |
+   | **Blocks:** a user would meet it (a wrong result, lost data, a security hole, a failing check), an acceptance criterion of the issue is not met, or a rule or a skill would send the next agent wrong. | Fix it. |
+   | **Small:** true, and nobody would meet it. | Fix it when that is a few lines inside the diff. Otherwise dismiss it in one line. |
+   | **Outside the issue.** | File it when it would be worth an issue with no review running (`no-broken-windows.md`). Otherwise dismiss it. |
+
+   List filed issues and dismissals in the PR body under `## Found along the way`.
+3. Push fixes as new commits. Only a fix for a blocking finding in the code gets a second round, and it goes to the same reviewer, continued, not to a new one. A fix to a comment, a doc, a rule or a skill is not reviewed again. There is no third round.
+4. Mark `(REVIEW)` done when no blocking finding is open, with the review's last line, what was dismissed and the issues filed. Mark it `(BLOCKED)` only when a blocking finding is still open after the second round, and say which. No issue is filed because a commit went unread.
 
 Do not merge the PR unless the user asks.
