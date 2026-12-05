@@ -54,7 +54,7 @@ Every issue ends with this section. Pick the model and effort per step with `.ai
 ```markdown
 ## Models and Effort
 
-Follow `.ai/rules/models-and-effort.md`: check the model before you start.
+Follow `.ai/rules/models-and-effort.md`: check the model and effort before you start.
 
 | Step | Model | Effort |
 |---|---|---|

@@ -10,7 +10,7 @@ Turn an issue into a reviewed PR. The issue body is the tracker, not comments. F
 ## 1. Start
 
 1. No issue yet? Create it with `create-issue` first.
-2. `gh issue view N --json title,body` and check its **Models and Effort** section as `.ai/rules/models-and-effort.md` says, and stop here if the model is wrong. No section yet? Add it as `create-issue` describes, then check.
+2. `gh issue view N --json title,body` and check its **Models and Effort** section as `.ai/rules/models-and-effort.md` says, and stop here if the model or the effort is wrong. No section yet? Add it as `create-issue` describes, then check.
 3. `git status`. If the tree is dirty, stop and ask.
 4. Update the base branch from `.ai/project.md` with `git pull --ff-only`, then `git checkout -b feature/<N>-<short-slug>`.
 5. Assign yourself: `gh issue edit N --add-assignee "$(gh api user --jq .login)"`.
