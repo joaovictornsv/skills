@@ -35,11 +35,9 @@ Title: short and specific. Body:
 - `<path>`: <what changes there>
 - Reuse: `<helper or pattern>` in `<path>`
 - Tests: `<test file to extend or create>`
-
-## Models and Effort
-
-<see Models and Effort below>
 ```
+
+End the body with the Models and Effort section below, filled in.
 
 **Bug:** replace Context and Scope with **What happens**, **Expected** and **Steps to reproduce**. Where to change names the fault, or the suspects you narrowed it to.
 

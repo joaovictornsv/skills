@@ -56,7 +56,7 @@ Always on. Skills link to them instead of repeating them.
 
 | Skill | What it does |
 | --- | --- |
-| `create-issue` | Writes a GitHub issue for the developer who implements it: context, scope, acceptance criteria and where to change (files, code to reuse, tests) and the model and effort for each step. Has variants for bugs, vague features (problem, must have, out of scope, given/when/then) and findings. |
+| `create-issue` | Writes a GitHub issue for the developer who implements it: context, scope, acceptance criteria and where to change (files, code to reuse, tests), and which model and effort to use for each step. Has variants for bugs, vague features (problem, must have, out of scope, given/when/then) and findings. |
 | `implement-issue` | Takes an issue to a reviewed PR: stops if the session runs a different model than the issue lists, execution checklist in the issue body with proof per item, failing test first for bugs, a browser test with `qa` before the PR, PR through `create-pr`, then a review by a separate agent with `review-pr`. |
 | `create-pr` | Runs the project's checks, then opens a PR with a Summary, an Agent test plan (commands already run and checked) and a Test plan (product steps for a person). |
 | `review-pr` | Reviews a PR, a branch or the current diff against its context: real issues, gaps, pattern drift, code that could be smaller, security and performance. Says which findings block, and ends with `Ready to merge: yes/no`. |

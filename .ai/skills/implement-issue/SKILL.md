@@ -9,11 +9,11 @@ Turn an issue into a reviewed PR. The issue body is the tracker, not comments. F
 
 ## 1. Start
 
-1. `git status`. If the tree is dirty, stop and ask.
-2. Update the base branch from `.ai/project.md` with `git pull --ff-only`, then `git checkout -b feature/<N>-<short-slug>`.
-3. `gh issue view N --json title,body` and assign yourself: `gh issue edit N --add-assignee "$(gh api user --jq .login)"`.
-4. No issue yet? Create it with `create-issue` first.
-5. Read the issue's **Models and Effort** section. If this session runs a different model than the one listed for the step you are about to do, stronger or weaker, stop and ask the user to switch. No section yet? Add it as `create-issue` describes, then check.
+1. No issue yet? Create it with `create-issue` first.
+2. `gh issue view N --json title,body` and read its **Models and Effort** section. If this session runs a different model than the one listed for the step you are about to do, stronger or weaker, stop here and ask the user to switch. No section yet? Add it as `create-issue` describes, then check.
+3. `git status`. If the tree is dirty, stop and ask.
+4. Update the base branch from `.ai/project.md` with `git pull --ff-only`, then `git checkout -b feature/<N>-<short-slug>`.
+5. Assign yourself: `gh issue edit N --add-assignee "$(gh api user --jq .login)"`.
 
 ## 2. Checklist in the issue body
 
