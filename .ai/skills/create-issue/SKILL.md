@@ -1,6 +1,6 @@
 ---
 name: create-issue
-description: Create or update a GitHub issue from a feature request, a bug, a vague idea or a finding. The issue is written for the developer who implements it - it names the files to change and the code to reuse. Use when the user asks to create, file, scope or update an issue.
+description: Create or update a GitHub issue from a feature request, a bug, a vague idea or a finding. The issue is written for the developer who implements it - it names the files to change, the code to reuse, and the model and effort to build it with. Use when the user asks to create, file, scope or update an issue.
 ---
 
 # create-issue
@@ -37,6 +37,8 @@ Title: short and specific. Body:
 - Tests: `<test file to extend or create>`
 ```
 
+End the body with the Models and Effort section below, filled in.
+
 **Bug:** replace Context and Scope with **What happens**, **Expected** and **Steps to reproduce**. Where to change names the fault, or the suspects you narrowed it to.
 
 **Vague feature** (the user describes a need, not a task): first ask what you need to know about who it is for and why. Then write Context as the problem and who feels it, Scope as **Must have** and **Out of scope**, and Acceptance criteria as `Given <context>, when <action>, then <result>` lines. Write it in the user's terms, not implementation terms.
@@ -44,6 +46,22 @@ Title: short and specific. Body:
 **Finding** from other work (`.ai/rules/no-broken-windows.md`): open with `Found while working on #N. Group: **<group>**.`, put the evidence in it, and keep it as small as the fix.
 
 **Sub-issue** (one piece of a parent issue that lands on its own): title `part of #<parent> - <title>`, e.g. `part of #42 - Reset link on the login page`. The title says what this piece does; the parent number is the only link.
+
+## Models and Effort
+
+Every issue ends with this section. Pick the model and effort per step with `.ai/rules/models-and-effort.md`.
+
+```markdown
+## Models and Effort
+
+Follow `.ai/rules/models-and-effort.md`: check the model before you start.
+
+| Step | Model | Effort |
+|---|---|---|
+| <step, or "All of it"> | <model> | <effort> |
+
+Why: <one line>
+```
 
 ## Create
 

@@ -10,6 +10,7 @@ Read `.ai/project.md` first: it holds this project's settings (base branch, chec
 | `.ai/rules/no-broken-windows.md` | Every flaw you find ends fixed, filed or dismissed. |
 | `.ai/rules/git-workflow.md` | Branches, commits and PRs. No history rewrites. |
 | `.ai/rules/docs-upkeep.md` | Fix these instructions when work proves them wrong. |
+| `.ai/rules/models-and-effort.md` | Which model and effort to run work on, and when to stop and ask to switch. |
 
 ## Skills (read the file when the task matches)
 
