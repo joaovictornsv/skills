@@ -4,7 +4,9 @@ Run each piece of work on a model strong enough for it, and no stronger.
 
 ## Before you start
 
-Check which model you are running as. When the issue's **Models and Effort** section lists a different model for the step you are about to do, stronger or weaker, stop and ask the user to switch (`/model`, and `/effort` for the effort) before writing any code. Do not carry on without the user's OK.
+Check the model **and** the effort you are running at against the issue's **Models and Effort** section. If either differs from what it lists for the step you are about to do, stronger or weaker, stop and ask the user to switch (`/model`, `/effort`) before writing any code. If you cannot tell your effort, ask the user to confirm it first.
+
+Only the user switches. Do not hand the main work to a subagent on another model or effort to get around this: it starts with only your brief and cannot stop to ask the user. Subagents stay for support work such as reviews.
 
 ## Picking a model
 

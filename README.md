@@ -51,7 +51,7 @@ Always on. Skills link to them instead of repeating them.
 | `no-broken-windows` | Every flaw found while working is fixed (in scope), filed as an issue (out of scope) or dismissed with a reason. Never left as a TODO or a note. Defines the four finding groups: Issue, Gap, Pattern drift, Lean. |
 | `git-workflow` | No force push, rebase, squash or amending pushed commits. Branch `feature/<issue>-<slug>`, PR-only merges. Commits are `#<issue> <title>` with optional bullets, no `feat:`/`fix:` prefixes. |
 | `docs-upkeep` | When work proves an instruction wrong, verify it and fix it in the one file that owns it. |
-| `models-and-effort` | Before writing code, check the model the issue lists and stop to ask for a switch when it differs. How to pick a model and effort per step, and habits: raise effort before changing model, Sonnet for support work, no `xhigh`/`max` unless asked. |
+| `models-and-effort` | Before writing code, check the model and effort the issue lists and stop to ask the user to switch when either differs (never switch by delegating the main work). How to pick a model and effort per step, and habits: raise effort before changing model, Sonnet for support work, no `xhigh`/`max` unless asked. |
 
 ## Skills
 
