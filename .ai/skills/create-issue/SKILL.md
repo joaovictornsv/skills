@@ -49,33 +49,18 @@ End the body with the Models and Effort section below, filled in.
 
 ## Models and Effort
 
-Every issue ends with this section, so the agent that implements it runs on a model strong enough for the work and no stronger. Pick per step; split the issue's work into steps only when they need different models.
-
-| The step | Model · effort |
-| --- | --- |
-| The issue names the exact change: values, files, small edits | Sonnet · medium |
-| A bigger code change with a clear plan | Sonnet · high |
-| Needs judgment: visual taste, a new structure, a refactor other work depends on, a performance budget | Opus · high |
-| Open-ended: a new area or look where a wrong start is costly | The strongest model (Fable) · high for the plan; Opus · high to build it once the user approves |
-| Only a person can do it: listen, play, decide | The user |
-
-Use the current version of each model. Effort is the first lever: `xhigh` only where the work is large and new, never `max`. Examples in `.ai/project.md` win over this table.
+Every issue ends with this section. Pick the model and effort per step with `.ai/rules/models-and-effort.md`.
 
 ```markdown
 ## Models and Effort
 
-**Before you start:** check which model you are running as. If it is not the one listed for the step you are about to do, stop and ask the user to switch (`/model`, and `/effort` for the effort) before writing any code. Do not carry on with a different model, stronger or weaker, without the user's OK.
+Follow `.ai/rules/models-and-effort.md`: check the model before you start.
 
 | Step | Model | Effort |
 |---|---|---|
 | <step, or "All of it"> | <model> | <effort> |
 
 Why: <one line>
-
-**Habits**
-- Start at the effort above. If the result is weak, raise the effort one level first; change the model only if that is not enough.
-- Support work does not need the main model: checks, PR text and reviews of small diffs are fine on Sonnet · medium.
-- Do not use `xhigh` or `max` unless this section says so.
 ```
 
 ## Create
